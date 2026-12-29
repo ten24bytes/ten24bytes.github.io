@@ -74,13 +74,28 @@ export const SITE = {
   name: basics.name,
   firstName: basics.name.split(" ")[0],
   tagline:
-    "Software engineer in Bengaluru. 16+ years of building for the web, now bringing GenAI into enterprise products.",
+    "Software engineer in Bengaluru. {career}+ years of building for the web, now bringing GenAI into enterprise products.",
+  // For search results and link previews, which can't update themselves: no year count.
+  description:
+    "Software engineer in Bengaluru, building for the web and now bringing GenAI into enterprise products.",
   avatar: "/ahmad-zaib.webp",
   linkedin: basics.url,
   github: "https://github.com/ten24bytes",
 };
 
-export const SUMMARY = basics.summary;
+/** Swaps a year count written in the resume for a placeholder that stays current. */
+function withPlaceholder(text: string, pattern: RegExp, placeholder: string) {
+  if (!pattern.test(text)) {
+    throw new Error(`The resume summary no longer matches ${pattern}. Update src/data/resume.ts.`);
+  }
+  return text.replace(pattern, placeholder);
+}
+
+export const SUMMARY = withPlaceholder(
+  withPlaceholder(basics.summary, /\d+(?=\+ years of experience)/, "{career}"),
+  /\d+(?=\+ years applying GenAI)/,
+  "{genai}",
+);
 export const LOCATION = basics.location;
 export const COMPANIES = groupByCompany(resume.work);
 export const SKILLS = resume.skills;

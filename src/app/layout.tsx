@@ -15,11 +15,11 @@ const previewImage = { url: "/og.png", width: 1200, height: 630, alt: SITE.name 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `${SITE.name} | Software Engineer`, template: `%s | ${SITE.name}` },
-  description: SITE.tagline,
+  description: SITE.description,
   alternates: { canonical: "/" },
   openGraph: {
     title: SITE.name,
-    description: SITE.tagline,
+    description: SITE.description,
     url: SITE.url,
     siteName: SITE.name,
     locale: "en_US",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: SITE.name,
-    description: SITE.tagline,
+    description: SITE.description,
     images: [previewImage],
   },
 };
@@ -40,7 +40,7 @@ const person = {
   name: SITE.name,
   url: SITE.url,
   image: `${SITE.url}${SITE.avatar}`,
-  description: SITE.tagline,
+  description: SITE.description,
   jobTitle: COMPANIES[0].roles[0].title,
   worksFor: { "@type": "Organization", name: COMPANIES[0].name },
   address: {

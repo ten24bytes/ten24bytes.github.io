@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import { ExperienceText } from "@/components/experience-text";
 import BlurFade from "@/components/magicui/blur-fade";
 import { Monogram } from "@/components/monogram";
 import CertificationsSection from "@/components/section/certifications-section";
@@ -7,6 +8,7 @@ import WorkSection from "@/components/section/work-section";
 import { EDUCATION, SITE, SKILLS, SUMMARY } from "@/data/resume";
 
 const STEP = 0.04;
+const BUILT_AT = new Date().toISOString();
 
 function Section({
   id,
@@ -43,7 +45,7 @@ export default function Page() {
             Hi, I&apos;m {SITE.firstName}
           </h1>
           <p className="text-muted-foreground max-w-[600px] md:text-lg lg:text-xl text-pretty">
-            {SITE.tagline}
+            <ExperienceText text={SITE.tagline} builtAt={BUILT_AT} />
           </p>
         </BlurFade>
         <BlurFade delay={STEP} className="order-1 md:order-2 flex-none">
@@ -59,7 +61,9 @@ export default function Page() {
       </section>
 
       <Section id="about" title="About" order={3}>
-        <p className="leading-relaxed text-muted-foreground text-pretty">{SUMMARY}</p>
+        <p className="leading-relaxed text-muted-foreground text-pretty">
+          <ExperienceText text={SUMMARY} builtAt={BUILT_AT} />
+        </p>
       </Section>
 
       <Section id="work" title="Work Experience" order={5}>

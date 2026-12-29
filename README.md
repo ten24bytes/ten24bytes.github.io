@@ -10,6 +10,7 @@ One static page built with Next.js, Tailwind CSS and Motion. Every push to `main
 | --- | --- |
 | Work, skills, education, certifications, About | The [resume gist](https://gist.github.com/ten24bytes/ea486395767481dcaecf5c2b06c4db83), then run `npm run sync-resume` and commit |
 | Tagline and links | `src/data/resume.ts` |
+| Start dates behind the "years of experience" counts | `src/lib/experience.ts` (the counts update themselves) |
 | Photo | `public/ahmad-zaib.webp` |
 | Link preview image | `public/og.png` |
 
