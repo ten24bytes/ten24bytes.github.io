@@ -38,10 +38,12 @@ const Dock = ({ className, children, magnification = DEFAULT_MAGNIFICATION, dist
   return (
     <DockContext.Provider value={{ mouseX, magnification, distance }}>
       <motion.div
-        onMouseMove={(e) => {
-          if (!reduceMotion) mouseX.set(e.pageX);
+        // Mouse only: a tap also fires mouse events, but nothing "leaves" afterwards,
+        // so the tapped icon would stay magnified.
+        onPointerMove={(e) => {
+          if (e.pointerType === "mouse" && !reduceMotion) mouseX.set(e.pageX);
         }}
-        onMouseLeave={() => mouseX.set(Infinity)}
+        onPointerLeave={() => mouseX.set(Infinity)}
         className={cn("mx-auto w-max h-full flex items-end justify-center overflow-visible rounded-full border", className)}
       >
         {children}
