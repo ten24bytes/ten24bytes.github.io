@@ -72,7 +72,8 @@ function groupByCompany(entries: Work[]): Company[] {
 export const SITE = {
   url: "https://ten24bytes.github.io",
   name: basics.name,
-  firstName: basics.name.split(" ")[0],
+  // What the site calls you when it uses a single name: the heading and page titles.
+  shortName: "Zaib",
   tagline:
     "Software engineer in Bengaluru. {career}+ years of building for the web, now bringing GenAI into enterprise products.",
   // For search results and link previews, which can't update themselves: no year count.

@@ -42,7 +42,7 @@ export default function Page() {
       >
         <BlurFade delay={STEP} className="gap-2 flex flex-col order-2 md:order-1">
           <h1 className="text-3xl font-semibold tracking-tighter sm:text-4xl lg:text-5xl">
-            Hi, I&apos;m {SITE.firstName}
+            Hi, I&apos;m {SITE.shortName}
           </h1>
           <p className="text-muted-foreground max-w-[600px] md:text-lg lg:text-xl text-pretty">
             <ExperienceText text={SITE.tagline} builtAt={BUILT_AT} />

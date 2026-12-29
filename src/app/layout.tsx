@@ -14,11 +14,11 @@ const previewImage = { url: "/og.png", width: 1200, height: 630, alt: SITE.name 
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: `${SITE.name} | Software Engineer`, template: `%s | ${SITE.name}` },
+  title: { default: `${SITE.shortName} | Software Engineer`, template: `%s | ${SITE.shortName}` },
   description: SITE.description,
   alternates: { canonical: "/" },
   openGraph: {
-    title: SITE.name,
+    title: SITE.shortName,
     description: SITE.description,
     url: SITE.url,
     siteName: SITE.name,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: SITE.name,
+    title: SITE.shortName,
     description: SITE.description,
     images: [previewImage],
   },
