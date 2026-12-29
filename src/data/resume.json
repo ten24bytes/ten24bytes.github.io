@@ -1,0 +1,293 @@
+{
+  "basics": {
+    "name": "Ahmad Zaib",
+    "url": "https://www.linkedin.com/in/ahmadzaib/",
+    "summary": "Software engineer with 16+ years of experience building web solutions and 3+ years applying GenAI, ML and data science to real business problems. I bridge solid engineering fundamentals (C#, ASP.NET MVC, Entity Framework, SQL Server) with Python/FastAPI backends and modern AI stacks, turning complex challenges into efficient, scalable solutions across real-time and healthcare domains. Currently part of Deloitte's Human Capital offering, delivering Agile solutions for a global audience.",
+    "location": {
+      "city": "Bengaluru",
+      "countryCode": "IN"
+    }
+  },
+  "work": [
+    {
+      "name": "Deloitte",
+      "position": "Senior Consultant",
+      "type": "full-time",
+      "startDate": "2020-08",
+      "summary": "Delivering enterprise solutions for Deloitte's Human Capital offering, with a focus on GenAI and ML engineering since moving from full-stack .NET development.",
+      "highlights": [
+        "Lead the design and development of enterprise web applications for Deloitte's Human Capital offering using C#, ASP.NET MVC, Entity Framework and SQL Server, serving multiple clients and end users",
+        "Moved into GenAI and ML engineering, building and deploying Python/FastAPI solutions that automate document generation, data extraction and reporting",
+        "Architected and delivered FastAPI backend REST APIs that integrate LLM-based capabilities into existing enterprise systems",
+        "Work with globally distributed, cross-functional teams in Agile/Scrum to take GenAI proofs of concept through to production",
+        "Partner with business stakeholders to identify high-impact GenAI/ML use cases and translate business problems into technical solutions",
+        "Mentor junior consultants and developers on GenAI adoption, Python best practices and modern AI tooling"
+      ],
+      "url": "https://www.linkedin.com/company/deloitte/",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "name": "Deloitte",
+      "position": "Consultant",
+      "type": "full-time",
+      "startDate": "2018-03",
+      "endDate": "2020-08",
+      "summary": "Built and supported enterprise web applications for Deloitte's Human Capital clients.",
+      "highlights": [
+        "Developed and maintained enterprise web applications for Human Capital clients using C#, ASP.NET MVC, Entity Framework and SQL Server",
+        "Contributed across the full SDLC (requirements, design, development, testing and deployment) in an Agile/Scrum delivery model",
+        "Built responsive front-end interfaces and optimized backend performance for HR and workforce management systems",
+        "Worked closely with QA and business analysts to deliver high-quality releases on time across multiple release cycles",
+        "Resolved production issues and implemented client-requested enhancements, keeping systems reliable"
+      ],
+      "url": "https://www.linkedin.com/company/deloitte/",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "name": "DevOn (formerly Prowareness)",
+      "position": "Associate Technical Architect",
+      "type": "full-time",
+      "startDate": "2016-03",
+      "endDate": "2018-02",
+      "summary": "Technical lead on a product for one of the Netherlands' foremost HR solutions providers.",
+      "highlights": [
+        "Worked in small, cross-functional Scrum teams, partnering with Product Owners to align delivery with client needs",
+        "Had full autonomy to select and adopt tools and technologies that drove product innovation",
+        "Guided architectural decisions on technology stacks and design patterns, and mentored junior developers",
+        "Upheld code quality through unit and automation testing, and owned the Continuous Delivery pipeline built on Microsoft Release Management"
+      ],
+      "url": "https://www.linkedin.com/company/devon/",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "name": "Prowareness",
+      "position": "Senior Development Specialist",
+      "type": "full-time",
+      "startDate": "2015-03",
+      "endDate": "2016-03",
+      "summary": "Senior developer on a product for one of the Netherlands' foremost HR solutions providers.",
+      "highlights": [
+        "Collaborated with Product Owners in small, cross-functional Scrum teams to meet client needs",
+        "Chose and implemented tools and technologies with full autonomy to drive product innovation",
+        "Guided technology and design-pattern decisions and mentored junior developers",
+        "Maintained code quality with unit and automation tests, and oversaw Continuous Delivery using Microsoft Release Management"
+      ],
+      "url": "https://www.linkedin.com/company/prowareness/",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "name": "Prowareness",
+      "position": "Development Specialist",
+      "type": "full-time",
+      "startDate": "2014-03",
+      "endDate": "2015-03",
+      "summary": "Developer on a product for one of the Netherlands' foremost HR solutions providers.",
+      "highlights": [
+        "Worked in small, cross-functional Scrum teams alongside Product Owners to deliver against client needs",
+        "Selected and applied tools and technologies independently to drive product innovation",
+        "Contributed to architectural and design-pattern decisions and mentored junior developers",
+        "Ensured code quality through unit and automation testing and helped run the Continuous Delivery pipeline on Microsoft Release Management"
+      ],
+      "url": "https://www.linkedin.com/company/prowareness/",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "name": "Kieon",
+      "position": "Software Engineer",
+      "type": "full-time",
+      "startDate": "2013-08",
+      "endDate": "2014-02",
+      "summary": "Core team developer on logistics and delivery management software.",
+      "highlights": [
+        "Developed software for logistics and delivery management used by major European retailers, including Tesco and Carrefour",
+        "Owned work end to end in the core development team, from coding and unit testing to deployment and ongoing product support"
+      ],
+      "url": "https://www.linkedin.com/company/kieon/",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "name": "Capco",
+      "position": "Consultant",
+      "type": "full-time",
+      "startDate": "2012-04",
+      "endDate": "2013-08",
+      "summary": "Consultant working with a leading UK-based software provider in the financial sector.",
+      "highlights": [
+        "Delivered high-performing solutions for a leading UK software provider in the financial sector",
+        "Worked in the core development team across coding, unit testing and deployment",
+        "Built robust, scalable financial applications using C#, ASP.NET MVC, NHibernate, Autofac and Microsoft SQL Server"
+      ],
+      "url": "https://www.linkedin.com/company/capco/",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "name": "Tesco HSC",
+      "position": "Software Engineer",
+      "type": "full-time",
+      "startDate": "2011-10",
+      "endDate": "2012-03",
+      "summary": "Developed and supported billing systems for Tesco, the world's third-largest retail chain.",
+      "highlights": [
+        "Developed front-end billing solutions for the world's third-largest retail chain",
+        "Provided real-time support for point-of-sale terminals and in-store servers across the UK",
+        "Wrote UNIX shell scripts to extract data and integrate reporting solutions",
+        "Delivered robust, scalable enhancements using C#, ASP.NET MVC and Microsoft SQL Server"
+      ],
+      "url": "https://www.linkedin.com/company/tesco-bengaluru/",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "name": "ContinuServe",
+      "position": "Technical Analyst",
+      "type": "full-time",
+      "startDate": "2010-07",
+      "endDate": "2011-10",
+      "summary": "Web developer for a leading US healthcare service provider.",
+      "highlights": [
+        "Maintained and enhanced client health profiles for a leading US healthcare service provider",
+        "Contributed to the web development team to deliver a consistent UI/UX across multiple platforms",
+        "Built reliable, scalable solutions with C# and Microsoft SQL Server in a regulated healthcare environment"
+      ],
+      "url": "https://www.linkedin.com/company/continuserve/",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "name": "Intellisoft Technologies",
+      "position": "Intern",
+      "type": "internship",
+      "startDate": "2010-02",
+      "endDate": "2010-07",
+      "summary": "Full-time internship maintaining web portals for US-based clients.",
+      "highlights": [
+        "Maintained and enhanced web portals for US-based clients built on a custom content management system",
+        "Worked with the web development team to deliver a seamless UI/UX across multiple platforms",
+        "Developed reliable, high-performing solutions with C#, ASP.NET MVC and Microsoft SQL Server"
+      ],
+      "url": "https://www.linkedin.com/company/intellisofttechnologies/",
+      "location": "New Delhi, IN"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Apeejay Institute of Technology (AKTU formerly UPTU)",
+      "area": "",
+      "studyType": "Master of Computer Applications",
+      "startDate": "2007-08-01",
+      "endDate": "2010-06-01",
+      "score": "",
+      "courses": [
+        "Computer Science"
+      ]
+    },
+    {
+      "institution": "Aligarh Muslim University",
+      "area": "Geology",
+      "studyType": "B.Sc. (Hons)",
+      "startDate": "2003-08-01",
+      "endDate": "2007-06-01",
+      "score": "",
+      "courses": [
+        "Geology",
+        "Physics",
+        "Mathematics"
+      ]
+    },
+    {
+      "institution": "Delhi Public School",
+      "area": "",
+      "studyType": "Senior Secondary School (Class 12)",
+      "startDate": "2001-04-01",
+      "endDate": "2002-03-31",
+      "score": "",
+      "courses": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Computer Science",
+        "English"
+      ]
+    },
+    {
+      "institution": "Delhi Public School",
+      "area": "",
+      "studyType": "Secondary School (Class 10)",
+      "startDate": "1999",
+      "endDate": "2000",
+      "score": "",
+      "courses": [
+        "Mathematics",
+        "Science",
+        "English",
+        "Social Studies",
+        "Sanskrit"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Claude 101",
+      "issuer": "Anthropic"
+    },
+    {
+      "name": "Claude Code in Action",
+      "issuer": "Anthropic"
+    },
+    {
+      "name": "Introduction to Agent Skills",
+      "issuer": "Anthropic"
+    },
+    {
+      "name": "Claude Certified Developer - Foundations",
+      "issuer": "Anthropic"
+    },
+    {
+      "name": "Introduction to Model Context Protocol",
+      "issuer": "Anthropic"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Generative AI",
+      "keywords": [
+        "Model Context Protocol (MCP)",
+        "Anthropic Claude",
+        "Claude Skills",
+        "LLM Integration"
+      ]
+    },
+    {
+      "name": "Python",
+      "keywords": [
+        "FastAPI",
+        "REST APIs",
+        "Machine Learning",
+        "Data Science"
+      ]
+    },
+    {
+      "name": ".NET Stack",
+      "keywords": [
+        "C#",
+        "ASP.NET MVC",
+        "Entity Framework",
+        "NHibernate",
+        "Autofac"
+      ]
+    },
+    {
+      "name": "Databases",
+      "keywords": [
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Delivery & Practices",
+      "keywords": [
+        "Agile/Scrum",
+        "Continuous Delivery",
+        "Microsoft Release Management",
+        "Unit and Automation Testing"
+      ]
+    }
+  ]
+}
