@@ -5,7 +5,6 @@ import { Separator } from "@/components/ui/separator";
 import { Tooltip, TooltipArrow, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { SITE } from "@/data/resume";
 import { HomeIcon } from "lucide-react";
-import Link from "next/link";
 
 const focusRing =
   "rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
@@ -51,9 +50,11 @@ export default function Navbar() {
       <Dock className="z-50 pointer-events-auto relative h-14 p-2 w-fit mx-auto flex gap-2 border bg-card/90 backdrop-blur-3xl shadow-[0_0_10px_3px] shadow-primary/5">
         <DockItem label="Home" icon={<HomeIcon aria-hidden="true" className="size-full" />}>
           {(icon) => (
-            <Link href="/#hero" aria-label="Home" className={focusRing}>
+            // A plain link: Next's Link doesn't scroll again once the URL already ends in #hero.
+            // eslint-disable-next-line @next/next/no-html-link-for-pages
+            <a href="/#hero" aria-label="Home" className={focusRing}>
               {icon}
-            </Link>
+            </a>
           )}
         </DockItem>
         <DockDivider />
